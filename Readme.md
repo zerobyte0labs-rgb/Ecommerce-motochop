@@ -1,8 +1,6 @@
 # Apex Moto – Motorcycle E-Commerce (Frontend + Backend)
 
-**Student:** `<Your Full Name>`
-**Course:** WAMD – TD–TP 2 (React frontend) and TD–TP 3 (backend API)
-**GitHub repository:** `<link to your repository>`
+**Student:** `ZEDDOUN Aya`
 
 ## 1. Description
 
